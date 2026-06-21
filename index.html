@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b6b4f" />
+  <meta name="description" content="EcoPulse — small choices, measurable impact." />
+  <title>EcoPulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="EcoPulse home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44"><path d="M34.5 8.5C23.3 9 13 14 10.2 23.1c-2.5 8 4.9 13.9 12.3 10.4 8.2-3.8 10.3-13.6 12-25Z"/><path d="M10 35c4-8.3 10.7-13.9 20-18"/></svg>
+        </span>
+        <span>EcoPulse</span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-button" aria-label="Notifications" id="notifyButton">
+          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+          <span class="unread"></span>
+        </button>
+        <button class="avatar" aria-label="Open profile">AM</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-row" aria-labelledby="welcome-heading">
+        <div>
+          <p class="eyebrow">SUNDAY, 21 JUNE</p>
+          <h1 id="welcome-heading">Good morning, Alex <span aria-hidden="true">🌿</span></h1>
+          <p>Your footprint is looking lighter this week.</p>
+        </div>
+        <button class="period-button" aria-label="Select reporting period">This month <span>⌄</span></button>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="card footprint-card">
+          <div class="card-heading">
+            <div>
+              <p class="label">YOUR CARBON FOOTPRINT</p>
+              <div class="big-stat"><strong>186</strong><span>kg CO₂e</span></div>
+            </div>
+            <span class="positive-pill">↓ 18% <small>vs May</small></span>
+          </div>
+
+          <div class="chart-wrap">
+            <div class="goal-line"><span>Monthly goal</span></div>
+            <div class="bars" aria-label="Weekly carbon footprint: week 1 52 kilograms, week 2 47 kilograms, week 3 49 kilograms, week 4 38 kilograms">
+              <div class="bar-item"><span class="bar" style="--value:78%"><i>52</i></span><small>W1</small></div>
+              <div class="bar-item"><span class="bar" style="--value:68%"><i>47</i></span><small>W2</small></div>
+              <div class="bar-item"><span class="bar" style="--value:72%"><i>49</i></span><small>W3</small></div>
+              <div class="bar-item current"><span class="bar" style="--value:50%"><i>38</i></span><small>W4</small></div>
+            </div>
+          </div>
+          <div class="impact-note"><span>✦</span><p><strong>12 kg under your monthly goal</strong><br>That’s like planting 1 tree.</p></div>
+        </article>
+
+        <article class="card sources-card">
+          <div class="card-title-row">
+            <div><p class="label">EMISSIONS BY SOURCE</p><h2>Where it comes from</h2></div>
+            <button class="text-button" id="detailsButton">View details</button>
+          </div>
+          <div class="source-layout">
+            <div class="donut" role="img" aria-label="Transport 42%, home energy 28%, food 19%, shopping 11%">
+              <div><strong>186</strong><span>kg total</span></div>
+            </div>
+            <ul class="legend">
+              <li><i class="dot transport"></i><span>Transport</span><strong>78 kg</strong><small>42%</small></li>
+              <li><i class="dot energy"></i><span>Home energy</span><strong>52 kg</strong><small>28%</small></li>
+              <li><i class="dot food"></i><span>Food</span><strong>35 kg</strong><small>19%</small></li>
+              <li><i class="dot shopping"></i><span>Shopping</span><strong>21 kg</strong><small>11%</small></li>
+            </ul>
+          </div>
+          <p class="sync-note"><span>✓</span> Auto-estimated from connected activity · updated now</p>
+        </article>
+
+        <article class="card challenge-card">
+          <div class="challenge-copy">
+            <div class="challenge-meta"><span>⚡ TODAY’S CHALLENGE</span><em>+40 pts</em></div>
+            <h2>Skip one car trip</h2>
+            <p>Walk, cycle, or take public transport for one journey today.</p>
+            <div class="challenge-impact"><span>🚲</span><strong>Save ~2.3 kg CO₂e</strong></div>
+            <button class="primary-button" id="completeChallenge">Mark as complete</button>
+          </div>
+          <div class="challenge-art" aria-hidden="true">
+            <span class="sun"></span><span class="cloud one"></span><span class="cloud two"></span>
+            <svg viewBox="0 0 230 150"><path class="hill-back" d="M0 112C44 63 87 70 119 109c27-35 68-43 111-11v52H0Z"/><path class="hill" d="M0 126c41-26 84-17 116 12 40-39 78-44 114-16v28H0Z"/><g class="bike"><circle cx="78" cy="115" r="24"/><circle cx="159" cy="115" r="24"/><path d="m78 115 27-43 22 43H78l20-30h43l18 30m-54-43-11-11m42 8h17M114 60h-18"/></g></svg>
+          </div>
+        </article>
+
+        <article class="card coach-card">
+          <div class="ai-orb">✦</div>
+          <div><p class="label">AI ECO COACH</p><h2>A small switch with a big win</h2><p>Most of your driving happens on weekends. Combining two errands could save <strong>4.8 kg CO₂e</strong> this month.</p></div>
+          <button class="coach-action" id="coachButton" aria-label="Open AI eco coach">→</button>
+        </article>
+      </section>
+
+      <section class="progress-section" aria-labelledby="progress-heading">
+        <div class="section-heading"><div><p class="label">KEEP THE MOMENTUM</p><h2 id="progress-heading">Your progress</h2></div><button class="text-button" id="reportButton">Monthly report →</button></div>
+        <div class="progress-grid">
+          <article class="mini-card"><span class="mini-icon fire">🔥</span><div><strong>12 days</strong><small>Current streak</small></div><span class="mini-note">Best: 18</span></article>
+          <article class="mini-card"><span class="mini-icon badge">♧</span><div><strong>9 badges</strong><small>Eco achievements</small></div><span class="mini-note">2 new</span></article>
+          <article class="mini-card"><span class="mini-icon rank">↗</span><div><strong>#24</strong><small>City leaderboard</small></div><span class="mini-note">↑ 6</span></article>
+          <article class="mini-card"><span class="mini-icon points">✦</span><div><strong>1,240 pts</strong><small>Green rewards</small></div><span class="mini-note">Redeem</span></article>
+        </div>
+      </section>
+
+      <section class="community-card" aria-labelledby="community-heading">
+        <div class="community-copy"><p class="label">YOUR COMMUNITY</p><h2 id="community-heading">Bengaluru goes car-free</h2><p>1,284 neighbors are working together to avoid 10 tonnes of CO₂ this month.</p><div class="community-progress"><span><i></i></span><strong>7.6t <small>of 10t</small></strong></div></div>
+        <div class="participants"><div><span>SK</span><span>RM</span><span>JP</span><span>+1.2k</span></div><button class="secondary-button" id="joinButton">Join challenge</button></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-item active" data-tab="Home"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3Z"/></svg><span>Home</span></button>
+      <button class="nav-item" data-tab="Track"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Track</span></button>
+      <button class="nav-item" data-tab="Challenges"><svg viewBox="0 0 24 24"><path d="M8 3h8v3c0 3-1.8 6-4 6S8 9 8 6V3Zm0 2H4c0 4 2 6 5 6m7-6h4c0 4-2 6-5 6m-3 1v5m-4 3h8m-6-3h4"/></svg><span>Challenges</span></button>
+      <button class="nav-item" data-tab="Community"><svg viewBox="0 0 24 24"><path d="M16 20v-2c0-2.2-1.8-4-4-4H6c-2.2 0-4 1.8-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 1c2.2 0 4 1.8 4 4v2m-3-14a4 4 0 0 1 0 7"/></svg><span>Community</span></button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <span class="modal-icon">✦</span><p class="label">AI ECO COACH</p>
+      <h2 id="modalTitle">Your next best action</h2>
+      <p>Bundle Saturday’s grocery and pharmacy trips. Based on your travel pattern, that avoids about <strong>4.8 kg CO₂e</strong> and saves nearly 35 minutes this month.</p>
+      <button class="primary-button" id="setReminder">Remind me Saturday</button>
+      <small>Private by design: recommendations are generated from anonymized activity patterns.</small>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
