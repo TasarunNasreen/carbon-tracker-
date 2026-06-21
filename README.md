@@ -26,4 +26,6 @@ The command builds the container, deploys it to `asia-south1`, and prints the pu
 
 ```powershell
 vercel --prod
+
 ```
+vercel website : https://ecopulse-beige.vercel.app/
